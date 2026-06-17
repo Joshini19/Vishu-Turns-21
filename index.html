@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Happy Birthday, Vishuu</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Mute background music" aria-pressed="false">Music On</button>
+    <main class="app" id="app">
+      <section class="screen gate-screen is-active" id="gateScreen" aria-label="Birthday opening">
+        <div class="ambient-stars" aria-hidden="true"></div>
+        <div class="gate-copy">
+          <p class="eyebrow">A tiny universe made with love</p>
+          <h1>Happy Birthday, Vishuu</h1>
+          <p class="gate-note">Every photo is a little star. The last one is just for you.</p>
+          <button class="primary-action" id="beginBtn" type="button">Begin</button>
+        </div>
+      </section>
+
+      <section class="screen universe-screen" id="universeScreen" aria-label="Our 3 Year Journey">
+        <div class="universe-bg" aria-hidden="true"></div>
+        <div class="soft-particles" aria-hidden="true"></div>
+        <div class="floating-hearts" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Section 5</p>
+            <h2>Our Journey</h2>
+          </div>
+          <button class="ghost-action" id="letterBtn" type="button">Open Letter</button>
+        </header>
+
+        <div class="journey-layout" aria-live="polite">
+          <article class="story-card">
+            <p class="eyebrow">Our 3 year journey</p>
+            <h3>Our 3-Year Journey <span aria-hidden="true">&hearts;</span></h3>
+            <p>Three years ago, what started as a simple friendship slowly became one of the most beautiful parts of my life.</p>
+            <p>From hostel corridors filled with endless conversations to college days packed with laughter, stress, memories, and random adventures, every moment became special because we experienced it together.</p>
+            <p>Some days were chaotic, some days were unforgettable, but through everything, we somehow managed to stay on the same wavelength.</p>
+            <p>The inside jokes, late-night talks, shared struggles, celebrations, and countless memories created a bond that feels impossible to replace.</p>
+            <p>You became more than a friend.</p>
+            <p>You became someone who understands my silence, my emotions, my moods, and somehow always knows how to make things better.</p>
+            <p>Looking back at these three years feels like looking at a collection of the happiest chapters of life.</p>
+            <p>No matter where life takes us next, these memories will always remain among the most precious ones.</p>
+          </article>
+
+          <aside class="timeline-panel">
+            <div class="timeline-header">
+              <div>
+                <p class="eyebrow">Animated friendship timeline</p>
+                <h3 id="memoryCounter">Memory 01 / 35</h3>
+              </div>
+              <div class="timeline-controls">
+                <button class="nav-button prev" id="prevBtn" type="button" aria-label="Previous memory">&lsaquo;</button>
+                <button class="nav-button next" id="nextBtn" type="button" aria-label="Next memory">&rsaquo;</button>
+              </div>
+            </div>
+
+            <button class="featured-memory" id="featuredMemory" type="button" aria-label="Open active memory">
+              <img id="featuredMemoryImage" src="assets/memories/memories 1.jpg" alt="Birthday memory 1">
+              <span class="featured-shine" aria-hidden="true"></span>
+            </button>
+
+            <div class="timeline-track" id="timelineTrack" aria-label="All memory photos"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="screen envelope-screen" id="envelopeScreen" aria-label="Birthday letter envelope">
+        <div class="letter-glow" aria-hidden="true"></div>
+        <button class="back-link" id="backToMemoriesBtn" type="button">Back to memories</button>
+        <div class="envelope-wrap">
+          <p class="eyebrow">Private birthday letter</p>
+          <button class="envelope" id="envelopeBtn" type="button" aria-label="Open the birthday envelope">
+            <span class="envelope-back"></span>
+            <span class="envelope-paper"></span>
+            <span class="envelope-front"></span>
+            <span class="envelope-flap"></span>
+            <span class="seal">V</span>
+          </button>
+          <p class="envelope-hint">Tap the envelope when you are ready.</p>
+        </div>
+      </section>
+
+      <section class="screen letter-screen" id="letterScreen" aria-label="Birthday letter">
+        <div class="letter-scene">
+          <article class="letter-card">
+            <div class="keepsake-photo">
+              <button class="photo-button" id="letterPhotoBtn" type="button" aria-label="Open special birthday photo">
+                <img src="assets/letter/final-letter-photo.jpg" alt="A special birthday keepsake photo">
+              </button>
+              <span>Only inside this letter</span>
+            </div>
+            <div class="letter-copy">
+              <p class="eyebrow">For Vishuu</p>
+              <h2>One photo, one letter, all the love</h2>
+              <p>Happy birthday to the girl who makes ordinary days feel like they were secretly planned by the stars.</p>
+              <p>You are laughter, softness, strength, and the kind of presence people remember long after the moment is gone.</p>
+              <p>I made the memories into a universe, but this picture stays here because some moments deserve their own quiet place.</p>
+              <p>May this year bring you peace that stays, happiness that surprises you, and love that feels easy to trust.</p>
+              <p class="signature">With all my heart, always.</p>
+            </div>
+          </article>
+          <div class="final-actions">
+            <button class="primary-action" id="replayBtn" type="button">Replay Letter</button>
+            <button class="ghost-action" id="visitMemoriesBtn" type="button">Visit Memories</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="memory-dialog" id="memoryDialog" aria-label="Expanded memory">
+      <button class="close-dialog" id="closeDialogBtn" type="button" aria-label="Close">&times;</button>
+      <button class="dialog-nav prev" id="dialogPrevBtn" type="button" aria-label="Previous memory">&lsaquo;</button>
+      <figure>
+        <img id="dialogImage" alt="">
+        <figcaption id="dialogCaption"></figcaption>
+      </figure>
+      <button class="dialog-nav next" id="dialogNextBtn" type="button" aria-label="Next memory">&rsaquo;</button>
+    </dialog>
+
+    <dialog class="letter-photo-dialog" id="letterPhotoDialog" aria-label="Special letter photo">
+      <button class="close-dialog" id="closeLetterPhotoBtn" type="button" aria-label="Close">&times;</button>
+      <img src="assets/letter/final-letter-photo.jpg" alt="The exclusive birthday letter photo">
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
